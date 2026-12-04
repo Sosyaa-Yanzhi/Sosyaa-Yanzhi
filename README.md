@@ -16,12 +16,14 @@ I'm a CS student at Nanjing University of Posts and Telecommunications (NJUPT), 
 **Tools & Frameworks:**
 ![xLua](https://img.shields.io/badge/xLua-239120?style=for-the-badge&logo=lua&logoColor=white)
 ![PuerTS](https://img.shields.io/badge/PuerTS-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Photon](https://img.shields.io/badge/Photon-0050FF?style=for-the-badge&logo=lightning&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 #### 🎮 What I'm working on
 - Currently learning Unreal Engine 5 and improving my Unity skills.
 - Building small game prototypes to practice my client development skills.
 - Exploring hot-update solutions using xLua and PuerTS.
+- Developing multiplayer game features using Photon.
 
 #### 📫 How to reach me
 - 🌐 Blog: [sosyaa.top](https://sosyaa.top)

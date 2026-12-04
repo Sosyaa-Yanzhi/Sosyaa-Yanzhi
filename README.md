@@ -24,5 +24,5 @@ I'm a CS student at Nanjing University of Posts and Telecommunications (NJUPT), 
 - Exploring hot-update solutions using xLua and PuerTS.
 
 #### 📫 How to reach me
-- 🌐 Blog: [My Blog](http://sosyaa.top)
+- 🌐 Blog: [sosyaa.top](https://sosyaa.top)
 - 📧 Email: [1077511618@qq.com](mailto:1077511618@qq.com)

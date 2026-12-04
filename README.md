@@ -1,4 +1,4 @@
-### Hi there 👋, I'm [你的名字/昵称]
+### Hi there 👋, I'm Sosyaa-Yanzhi
 
 I'm a CS student at Nanjing University of Posts and Telecommunications (NJUPT), majoring in Game Client Development.
 
